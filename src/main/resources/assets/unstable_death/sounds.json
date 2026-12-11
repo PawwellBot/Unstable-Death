@@ -1,0 +1,8 @@
+{
+  "death": {
+    "replace": true,
+    "subtitle": "subtitles.entity.player.death",
+    "sounds": ["unstable_death:death"]
+  }
+}
+

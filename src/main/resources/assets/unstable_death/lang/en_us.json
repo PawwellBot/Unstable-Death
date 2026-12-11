@@ -1,0 +1,5 @@
+{
+  "unstable_death.options.proximity_sound": "Proximity Sound",
+  "unstable_death.options.proximity_sound.tooltip": "Play other players’ death sounds from where they died, fading with distance.",
+  "unstable_death.options.volume": "Death Sound Volume"
+}

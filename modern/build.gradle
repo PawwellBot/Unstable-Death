@@ -1,0 +1,16 @@
+plugins {
+    id 'net.fabricmc.fabric-loom' version "${loom_version}"
+}
+
+base.archivesName = 'unstable-death-26.x'
+
+dependencies {
+    minecraft 'com.mojang:minecraft:26.1'
+    implementation "net.fabricmc:fabric-loader:${loader_version}"
+    compileOnly('com.terraformersmc:modmenu:18.0.2') { transitive = false }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.release = 25
+}
+

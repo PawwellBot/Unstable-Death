@@ -1,0 +1,17 @@
+plugins {
+    id 'net.fabricmc.fabric-loom-remap' version "${loom_version}"
+}
+
+base.archivesName = 'unstable-death-1.21.11'
+
+dependencies {
+    minecraft 'com.mojang:minecraft:1.21.11'
+    mappings loom.officialMojangMappings()
+    modImplementation "net.fabricmc:fabric-loader:${loader_version}"
+    modCompileOnly('com.terraformersmc:modmenu:17.0.1') { transitive = false }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.release = 21
+}
+

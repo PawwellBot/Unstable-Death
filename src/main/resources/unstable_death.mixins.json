@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "io.github.unstabledeath.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ClientPacketListenerMixin",
+    "SoundEngineMixin",
+    "VanillaPackResourcesBuilderMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
+

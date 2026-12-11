@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "unstable_death",
+  "version": "${version}",
+  "name": "Unstable Death",
+  "description": "Plays a custom sound when you or another player dies.",
+  "icon": "assets/unstable_death/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "modmenu": ["io.github.unstabledeath.client.DeathSoundModMenu"]
+  },
+  "mixins": ["unstable_death.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "1.21.11",
+    "java": ">=21"
+  }
+}
+
